@@ -1,1 +1,617 @@
-{}
+{
+  "africa": {
+    "ko": "아프리카",
+    "definition": "The continent where this adventure takes place.",
+    "level": "배경"
+  },
+  "african": {
+    "ko": "아프리카의",
+    "definition": "From or related to Africa.",
+    "level": "배경"
+  },
+  "tanzania": {
+    "ko": "탄자니아",
+    "definition": "An East African country named in the animals' migration route.",
+    "level": "배경"
+  },
+  "kenya": {
+    "ko": "케냐",
+    "definition": "An East African country the migrating animals travel toward in the story.",
+    "level": "배경"
+  },
+  "mara river": {
+    "ko": "마라강",
+    "definition": "The river the migrating animals must cross in this story.",
+    "level": "배경"
+  },
+  "masai": {
+    "ko": "마사이 사람들",
+    "definition": "The name used in the book for the Maasai people of East Africa.",
+    "level": "배경"
+  },
+  "thomson’s gazelle": {
+    "ko": "톰슨가젤",
+    "definition": "A small, slender antelope seen in the story.",
+    "level": "분야"
+  },
+  "pennsylvania": {
+    "ko": "펜실베이니아주",
+    "definition": "A US state; the book about it helps the children return home.",
+    "level": "배경"
+  },
+  "frog creek woods": {
+    "ko": "프로그크리크 숲",
+    "definition": "The woods near the children's home, where the tree house appears.",
+    "level": "배경"
+  },
+  "morgan le fay": {
+    "ko": "모건 르 페이",
+    "definition": "The magical librarian who gives the children their quest.",
+    "level": "배경"
+  },
+  "master librarians": {
+    "ko": "마스터 사서들",
+    "definition": "The special librarian role the children hope to earn in the story.",
+    "level": "배경"
+  },
+  "wild west": {
+    "ko": "미국 서부 개척 시대",
+    "definition": "The setting of an earlier adventure the children remember.",
+    "level": "배경"
+  },
+  "the plains of africa": {
+    "ko": "아프리카의 초원",
+    "definition": "The title of the research book Morgan gives Jack.",
+    "level": "배경"
+  },
+  "wildebeest": {
+    "ko": "누",
+    "definition": "A large African antelope with horns and a shaggy mane.",
+    "level": "분야"
+  },
+  "gazelle": {
+    "ko": "가젤",
+    "definition": "A small, slender antelope.",
+    "level": "분야"
+  },
+  "hyena": {
+    "ko": "하이에나",
+    "definition": "An African predator whose call can sound like laughter.",
+    "level": "분야"
+  },
+  "vulture": {
+    "ko": "독수리류 새",
+    "definition": "A large bird that feeds mainly on dead animals.",
+    "level": "분야"
+  },
+  "lionesses": {
+    "ko": "암사자들",
+    "definition": "Female adult lions.",
+    "level": "분야"
+  },
+  "cubs": {
+    "ko": "새끼 사자들",
+    "definition": "Young lions in this scene.",
+    "level": "분야"
+  },
+  "honey guide": {
+    "ko": "벌꿀길잡이새",
+    "definition": "The little gray bird that leads the children to a beehive.",
+    "level": "분야"
+  },
+  "beehive": {
+    "ko": "벌집",
+    "definition": "A home where bees live and store honey.",
+    "level": "분야"
+  },
+  "honeycomb": {
+    "ko": "벌집의 밀랍 구조",
+    "definition": "The wax cells in a hive that hold honey.",
+    "level": "분야"
+  },
+  "predator": {
+    "ko": "포식자",
+    "definition": "An animal that hunts other animals for food.",
+    "level": "핵심"
+  },
+  "migrate": {
+    "ko": "이동하다",
+    "definition": "To move to another place at certain times of year.",
+    "level": "핵심"
+  },
+  "graze": {
+    "ko": "풀을 뜯다",
+    "definition": "To eat grass growing on the ground.",
+    "level": "핵심"
+  },
+  "pride": {
+    "ko": "사자 무리",
+    "definition": "A group of lions living together.",
+    "level": "핵심"
+  },
+  "trunk": {
+    "ko": "코끼리의 코",
+    "definition": "An elephant's long nose used to lift things and spray water.",
+    "level": "핵심"
+  },
+  "plains": {
+    "ko": "초원 지대",
+    "definition": "Wide areas of mostly flat, open land.",
+    "level": "핵심"
+  },
+  "plain": {
+    "ko": "초원",
+    "definition": "A wide area of mostly flat, open land.",
+    "level": "핵심"
+  },
+  "pack": {
+    "ko": "배낭",
+    "definition": "The bag Jack carries on his back.",
+    "level": "핵심"
+  },
+  "feast": {
+    "ko": "실컷 먹기",
+    "definition": "A large, enjoyable meal.",
+    "level": "핵심"
+  },
+  "quicksand": {
+    "ko": "유사, 몸이 빠지는 모래",
+    "definition": "Very wet sand that can be difficult to get out of; Annie compares the mud to it.",
+    "level": "도전"
+  },
+  "coarsest": {
+    "ko": "가장 거친",
+    "definition": "The roughest and toughest, describing the grass.",
+    "level": "도전"
+  },
+  "reputation": {
+    "ko": "평판",
+    "definition": "What people generally think or say about someone or something.",
+    "level": "도전"
+  },
+  "coward": {
+    "ko": "겁쟁이",
+    "definition": "Someone who is very afraid to face danger.",
+    "level": "도전"
+  },
+  "trespassing": {
+    "ko": "허락 없이 들어온 것",
+    "definition": "Entering someone's land without permission.",
+    "level": "도전"
+  },
+  "dignified": {
+    "ko": "위엄 있는",
+    "definition": "Calm and worthy of respect.",
+    "level": "도전"
+  },
+  "glade": {
+    "ko": "숲속 빈터",
+    "definition": "An open space among trees in a forest.",
+    "level": "도전"
+  },
+  "frantic": {
+    "ko": "다급한",
+    "definition": "Very worried and moving urgently.",
+    "level": "도전"
+  },
+  "lunged": {
+    "ko": "몸을 내뻗었다",
+    "definition": "Moved forward suddenly with a strong effort.",
+    "level": "도전"
+  },
+  "shimmering": {
+    "ko": "은은하게 빛나는",
+    "definition": "Shining with a soft, changing light.",
+    "level": "도전"
+  },
+  "piercing": {
+    "ko": "꿰뚫는 듯한",
+    "definition": "Very sharp and intense, describing the lion's gaze.",
+    "level": "도전"
+  },
+  "spick-and-span": {
+    "ko": "아주 말끔한",
+    "definition": "Completely clean and neat.",
+    "level": "도전"
+  },
+  "keep an eye out": {
+    "ko": "주의 깊게 살피다",
+    "definition": "To watch carefully for something.",
+    "level": "핵심"
+  },
+  "catch their breath": {
+    "ko": "숨을 고르다",
+    "definition": "To breathe normally again after running.",
+    "level": "핵심"
+  },
+  "sidetracked": {
+    "ko": "다른 일에 정신이 팔린",
+    "definition": "Distracted from the main task.",
+    "level": "도전"
+  },
+  "out of nowhere": {
+    "ko": "어디선가 갑자기",
+    "definition": "Appearing suddenly without being seen coming.",
+    "level": "핵심"
+  },
+  "now or never": {
+    "ko": "지금 아니면 기회가 없어",
+    "definition": "This is the moment to act before the chance is lost.",
+    "level": "핵심"
+  },
+  "whisper": {
+    "ko": "속삭이다",
+    "definition": "To speak very quietly.",
+    "level": "복습"
+  },
+  "shadow": {
+    "ko": "그림자",
+    "definition": "A dark shape made when something blocks the light.",
+    "level": "복습"
+  },
+  "branch": {
+    "ko": "나뭇가지",
+    "definition": "A woody part growing out from a tree.",
+    "level": "복습"
+  },
+  "grabbed": {
+    "ko": "붙잡았다",
+    "definition": "Took hold of something quickly and firmly.",
+    "level": "복습"
+  },
+  "heavy": {
+    "ko": "무거운",
+    "definition": "Weighing a lot.",
+    "level": "복습"
+  },
+  "delicate": {
+    "ko": "가냘픈",
+    "definition": "Small and fine in appearance.",
+    "level": "핵심"
+  },
+  "leaped": {
+    "ko": "뛰어올랐다",
+    "definition": "Jumped a long way or high into the air.",
+    "level": "핵심"
+  },
+  "thumped": {
+    "ko": "쿵쿵 부딪쳤다",
+    "definition": "Hit something with a heavy, dull sound.",
+    "level": "도전"
+  },
+  "swayed": {
+    "ko": "흔들렸다",
+    "definition": "Moved gently from side to side.",
+    "level": "핵심"
+  },
+  "ancient": {
+    "ko": "아주 오래된",
+    "definition": "From a time very long ago.",
+    "level": "핵심"
+  },
+  "scroll": {
+    "ko": "두루마리",
+    "definition": "A rolled piece of paper or parchment with writing on it.",
+    "level": "핵심"
+  },
+  "riddle": {
+    "ko": "수수께끼",
+    "definition": "A question whose answer must be worked out from clues.",
+    "level": "핵심"
+  },
+  "research": {
+    "ko": "조사, 탐구",
+    "definition": "Studying information to learn more about a subject.",
+    "level": "핵심"
+  },
+  "hordes": {
+    "ko": "엄청나게 많은 무리",
+    "definition": "Very large groups gathered together.",
+    "level": "도전"
+  },
+  "squeezed": {
+    "ko": "꽉 감았다",
+    "definition": "Closed tightly, describing Jack's eyes.",
+    "level": "핵심"
+  },
+  "rustling": {
+    "ko": "바스락거리는",
+    "definition": "Making a soft sound as leaves move against each other.",
+    "level": "도전"
+  },
+  "peeked": {
+    "ko": "살짝 내다보았다",
+    "definition": "Looked quickly from behind or through something.",
+    "level": "핵심"
+  },
+  "peered": {
+    "ko": "자세히 들여다보았다",
+    "definition": "Looked closely or carefully.",
+    "level": "핵심"
+  },
+  "horned": {
+    "ko": "뿔이 있는",
+    "definition": "Having horns on the head.",
+    "level": "핵심"
+  },
+  "steep": {
+    "ko": "가파른",
+    "definition": "Rising or falling at a sharp angle.",
+    "level": "핵심"
+  },
+  "bank": {
+    "ko": "강둑",
+    "definition": "The land along the edge of a river.",
+    "level": "핵심"
+  },
+  "riverbank": {
+    "ko": "강둑",
+    "definition": "The land beside a river.",
+    "level": "핵심"
+  },
+  "hooves": {
+    "ko": "발굽들",
+    "definition": "The hard coverings on animals' feet.",
+    "level": "분야"
+  },
+  "hazy": {
+    "ko": "뿌연",
+    "definition": "Not clear because of mist, dust, or light in the air.",
+    "level": "도전"
+  },
+  "depends on": {
+    "ko": "의지하다",
+    "definition": "Needs someone or something to work or survive.",
+    "level": "핵심"
+  },
+  "vanished": {
+    "ko": "사라졌다",
+    "definition": "Disappeared from sight.",
+    "level": "핵심"
+  },
+  "disaster": {
+    "ko": "큰일, 재난",
+    "definition": "A very serious problem or harmful event.",
+    "level": "핵심"
+  },
+  "slipped": {
+    "ko": "미끄러졌다",
+    "definition": "Lost a firm footing and slid unexpectedly.",
+    "level": "핵심"
+  },
+  "roots": {
+    "ko": "나무뿌리들",
+    "definition": "The parts of a plant that usually grow into the ground.",
+    "level": "핵심"
+  },
+  "tangle": {
+    "ko": "얽힌 덩어리",
+    "definition": "A mass of things twisted together.",
+    "level": "도전"
+  },
+  "sinking": {
+    "ko": "가라앉는 중인",
+    "definition": "Moving lower into mud or water.",
+    "level": "핵심"
+  },
+  "drag": {
+    "ko": "끌다",
+    "definition": "To pull something along with effort.",
+    "level": "핵심"
+  },
+  "concentrate": {
+    "ko": "집중하다",
+    "definition": "To give all your attention to what you are doing.",
+    "level": "핵심"
+  },
+  "fury": {
+    "ko": "격한 분노",
+    "definition": "Very strong anger.",
+    "level": "도전"
+  },
+  "trampled": {
+    "ko": "짓밟힌",
+    "definition": "Stepped on heavily by people or animals.",
+    "level": "도전"
+  },
+  "scrambling": {
+    "ko": "힘겹게 기어오르는",
+    "definition": "Climbing quickly with difficulty.",
+    "level": "도전"
+  },
+  "mocking": {
+    "ko": "비웃는 듯한",
+    "definition": "Seeming to make fun of someone.",
+    "level": "도전"
+  },
+  "sloping": {
+    "ko": "경사진",
+    "definition": "Going down at an angle.",
+    "level": "핵심"
+  },
+  "scurried": {
+    "ko": "종종걸음으로 달아났다",
+    "definition": "Moved away quickly with short steps.",
+    "level": "도전"
+  },
+  "bend": {
+    "ko": "굽이",
+    "definition": "A place where a river changes direction.",
+    "level": "핵심"
+  },
+  "pond": {
+    "ko": "연못",
+    "definition": "A small area of still water.",
+    "level": "핵심"
+  },
+  "glanced": {
+    "ko": "힐끗 보았다",
+    "definition": "Looked quickly at something.",
+    "level": "핵심"
+  },
+  "waded": {
+    "ko": "물을 헤치며 걸었다",
+    "definition": "Walked through shallow water.",
+    "level": "도전"
+  },
+  "dipped": {
+    "ko": "담갔다",
+    "definition": "Put something briefly into liquid.",
+    "level": "핵심"
+  },
+  "sneak away": {
+    "ko": "몰래 떠나다",
+    "definition": "To leave quietly without being noticed.",
+    "level": "핵심"
+  },
+  "spray": {
+    "ko": "물보라",
+    "definition": "Water sent through the air in many small drops.",
+    "level": "핵심"
+  },
+  "soaking wet": {
+    "ko": "흠뻑 젖은",
+    "definition": "Completely wet.",
+    "level": "핵심"
+  },
+  "flitted": {
+    "ko": "가볍게 날아다녔다",
+    "definition": "Moved quickly and lightly through the air.",
+    "level": "도전"
+  },
+  "twittered": {
+    "ko": "짹짹거렸다",
+    "definition": "Made a series of short, light bird sounds.",
+    "level": "도전"
+  },
+  "dull gray": {
+    "ko": "칙칙한 회색",
+    "definition": "Gray without bright or shiny color.",
+    "level": "핵심"
+  },
+  "darted": {
+    "ko": "쏜살같이 움직였다",
+    "definition": "Moved suddenly and quickly.",
+    "level": "도전"
+  },
+  "dappled": {
+    "ko": "햇빛과 그늘이 얼룩진",
+    "definition": "Marked with small patches of light and shade.",
+    "level": "도전"
+  },
+  "vines": {
+    "ko": "덩굴들",
+    "definition": "Plants with long stems that climb or trail.",
+    "level": "분야"
+  },
+  "pecked": {
+    "ko": "부리로 쪼았다",
+    "definition": "Struck at something with a bird's beak.",
+    "level": "핵심"
+  },
+  "scatter": {
+    "ko": "흩어지게 하다",
+    "definition": "To make things move apart in different directions.",
+    "level": "핵심"
+  },
+  "weeds": {
+    "ko": "잡초들",
+    "definition": "Wild plants growing where they are not wanted.",
+    "level": "핵심"
+  },
+  "jiggled": {
+    "ko": "흔들었다",
+    "definition": "Moved something with small, quick shakes.",
+    "level": "도전"
+  },
+  "stooped": {
+    "ko": "몸을 굽혔다",
+    "definition": "Bent the upper body forward and down.",
+    "level": "도전"
+  },
+  "spear": {
+    "ko": "창",
+    "definition": "A long weapon with a pointed end.",
+    "level": "분야"
+  },
+  "curved sword": {
+    "ko": "굽은 칼",
+    "definition": "A sword with a blade that bends rather than staying straight.",
+    "level": "분야"
+  },
+  "statue": {
+    "ko": "조각상",
+    "definition": "A figure made from stone, metal, or another solid material.",
+    "level": "핵심"
+  },
+  "narrowed": {
+    "ko": "가늘게 떴다",
+    "definition": "Made the eyes less wide while looking closely.",
+    "level": "핵심"
+  },
+  "chewed": {
+    "ko": "씹었다",
+    "definition": "Broke food into smaller pieces with the teeth.",
+    "level": "핵심"
+  },
+  "gracefully": {
+    "ko": "우아하게",
+    "definition": "With smooth, controlled movements.",
+    "level": "도전"
+  },
+  "crouched": {
+    "ko": "몸을 웅크렸다",
+    "definition": "Bent low with the knees close to the body.",
+    "level": "핵심"
+  },
+  "tiptoe": {
+    "ko": "발끝으로 살금살금 걷다",
+    "definition": "To walk quietly on the toes.",
+    "level": "핵심"
+  },
+  "flicked": {
+    "ko": "휙 움직였다",
+    "definition": "Moved something with a small, quick motion.",
+    "level": "도전"
+  },
+  "stirred": {
+    "ko": "몸을 뒤척였다",
+    "definition": "Moved slightly after resting.",
+    "level": "핵심"
+  },
+  "yawned": {
+    "ko": "하품했다",
+    "definition": "Opened the mouth wide when sleepy or tired.",
+    "level": "핵심"
+  },
+  "gaze": {
+    "ko": "시선",
+    "definition": "A steady look at someone or something.",
+    "level": "도전"
+  },
+  "rhythm": {
+    "ko": "일정한 움직임의 박자",
+    "definition": "A regular pattern of movement.",
+    "level": "도전"
+  },
+  "scrambled": {
+    "ko": "급히 기어올랐다",
+    "definition": "Climbed quickly using hands and feet.",
+    "level": "핵심"
+  },
+  "growled": {
+    "ko": "으르렁거렸다",
+    "definition": "Made a low, rough sound as a warning.",
+    "level": "핵심"
+  },
+  "barely": {
+    "ko": "거의 못, 간신히",
+    "definition": "Only just; by a very small amount.",
+    "level": "핵심"
+  },
+  "picnic": {
+    "ko": "소풍 식사",
+    "definition": "A meal eaten outdoors.",
+    "level": "복습"
+  }
+}
